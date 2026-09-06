@@ -4,35 +4,35 @@
   "license": "CC BY 4.0",
   "totals": {
     "games": 10000,
-    "freeToPlay": 2050,
-    "paid": 7950,
-    "totalEstimatedOwners": 9224025000,
+    "freeToPlay": 2023,
+    "paid": 7977,
+    "totalEstimatedOwners": 8884350000,
     "medianPaidPriceUsd": 6.99,
-    "meanPaidPriceUsd": 10.81,
-    "withMetacritic": 2802,
-    "linuxSupported": 2112,
-    "macSupported": 3177
+    "meanPaidPriceUsd": 10.93,
+    "withMetacritic": 2744,
+    "linuxSupported": 2080,
+    "macSupported": 3136
   },
   "priceTierDist": [
     {
       "value": "under5",
-      "count": 3541
+      "count": 3528
     },
     {
       "value": "5to15",
-      "count": 2629
+      "count": 2627
     },
     {
       "value": "free",
-      "count": 2033
+      "count": 2007
     },
     {
       "value": "15to30",
-      "count": 1402
+      "count": 1429
     },
     {
       "value": "30to60",
-      "count": 368
+      "count": 382
     },
     {
       "value": "over60",
@@ -42,97 +42,97 @@
   "reviewTierDist": [
     {
       "value": "very_positive",
-      "count": 4468
+      "count": 4596
     },
     {
       "value": "mixed",
-      "count": 2181
+      "count": 1967
     },
     {
       "value": "mostly_positive",
-      "count": 1733
+      "count": 1888
     },
     {
       "value": "overwhelmingly_positive",
-      "count": 872
+      "count": 930
     },
     {
       "value": "insufficient",
-      "count": 281
-    },
-    {
-      "value": "positive",
-      "count": 268
+      "count": 280
     },
     {
       "value": "mostly_negative",
-      "count": 159
+      "count": 178
     },
     {
-      "value": "negative",
-      "count": 29
+      "value": "positive",
+      "count": 144
     },
     {
       "value": "overwhelmingly_negative",
-      "count": 8
+      "count": 9
+    },
+    {
+      "value": "negative",
+      "count": 6
     },
     {
       "value": "very_negative",
-      "count": 1
+      "count": 2
     }
   ],
   "topGenres": [
     {
       "value": "Indie",
-      "count": 5912
+      "count": 5940
     },
     {
       "value": "Action",
-      "count": 4825
+      "count": 4797
     },
     {
       "value": "Adventure",
-      "count": 4088
-    },
-    {
-      "value": "RPG",
-      "count": 2520
+      "count": 4091
     },
     {
       "value": "Casual",
-      "count": 2506
+      "count": 2534
+    },
+    {
+      "value": "RPG",
+      "count": 2523
     },
     {
       "value": "Strategy",
-      "count": 2498
+      "count": 2502
     },
     {
       "value": "Simulation",
-      "count": 2258
+      "count": 2320
     },
     {
       "value": "Free To Play",
-      "count": 1325
+      "count": 1307
     },
     {
       "value": "Massively Multiplayer",
-      "count": 576
+      "count": 574
     },
     {
       "value": "Early Access",
-      "count": 568
+      "count": 570
     },
     {
       "value": "Sports",
-      "count": 428
+      "count": 422
     },
     {
       "value": "Racing",
-      "count": 372
+      "count": 371
     },
     {
       "value": "Utilities",
-      "count": 87
+      "count": 84
     },
     {
       "value": "Design & Illustration",
@@ -140,11 +140,11 @@
     },
     {
       "value": "Animation & Modeling",
-      "count": 40
+      "count": 39
     },
     {
       "value": "Video Production",
-      "count": 31
+      "count": 30
     },
     {
       "value": "Game Development",
@@ -159,90 +159,90 @@
       "count": 20
     },
     {
-      "value": "Software Training",
-      "count": 18
+      "value": "Violent",
+      "count": 19
     }
   ],
   "topCategories": [
     {
       "value": "Family Sharing",
-      "count": 9566
+      "count": 9579
     },
     {
       "value": "Single-player",
-      "count": 9076
+      "count": 9075
     },
     {
       "value": "Steam Achievements",
-      "count": 6751
+      "count": 6800
     },
     {
       "value": "Steam Cloud",
-      "count": 4981
+      "count": 5007
     },
     {
       "value": "Steam Trading Cards",
-      "count": 4390
+      "count": 4357
     },
     {
       "value": "Multi-player",
-      "count": 3690
+      "count": 3670
     },
     {
       "value": "Full controller support",
-      "count": 3533
+      "count": 3558
     },
     {
       "value": "Co-op",
-      "count": 2118
+      "count": 2121
     },
     {
       "value": "PvP",
-      "count": 1944
+      "count": 1955
     },
     {
       "value": "DualShock Controller Support",
-      "count": 1834
+      "count": 1888
     },
     {
       "value": "Online PvP",
-      "count": 1752
-    },
-    {
-      "value": "Partial Controller Support",
-      "count": 1702
+      "count": 1765
     },
     {
       "value": "DualSense Controller Support",
-      "count": 1674
+      "count": 1722
+    },
+    {
+      "value": "Partial Controller Support",
+      "count": 1709
     },
     {
       "value": "Online Co-op",
-      "count": 1490
+      "count": 1513
     },
     {
       "value": "Steam Leaderboards",
-      "count": 1249
+      "count": 1241
     },
     {
       "value": "Remote Play Together",
-      "count": 1067
+      "count": 1050
     },
     {
       "value": "Remote Play on TV",
-      "count": 1004
-    },
-    {
-      "value": "Shared/Split Screen",
-      "count": 921
+      "count": 990
     },
     {
       "value": "Steam Workshop",
-      "count": 918
+      "count": 935
+    },
+    {
+      "value": "Shared/Split Screen",
+      "count": 906
     },
     {
       "value": "In-App Purchases",
-      "count": 847
+      "count": 838
     }
   ],
   "releaseYearDist": [
@@ -276,7 +276,7 @@
     },
     {
       "value": 2004,
-      "count": 5
+      "count": 4
     },
     {
       "value": 2005,
@@ -284,423 +284,423 @@
     },
     {
       "value": 2006,
-      "count": 41
+      "count": 35
     },
     {
       "value": 2007,
-      "count": 78
+      "count": 74
     },
     {
       "value": 2008,
-      "count": 92
+      "count": 89
     },
     {
       "value": 2009,
-      "count": 159
+      "count": 153
     },
     {
       "value": 2010,
-      "count": 128
+      "count": 113
     },
     {
       "value": 2011,
-      "count": 164
+      "count": 158
     },
     {
       "value": 2012,
-      "count": 239
+      "count": 228
     },
     {
       "value": 2013,
-      "count": 327
+      "count": 313
     },
     {
       "value": 2014,
-      "count": 655
+      "count": 624
     },
     {
       "value": 2015,
-      "count": 768
+      "count": 749
     },
     {
       "value": 2016,
-      "count": 942
+      "count": 924
     },
     {
       "value": 2017,
-      "count": 829
+      "count": 815
     },
     {
       "value": 2018,
-      "count": 727
+      "count": 731
     },
     {
       "value": 2019,
-      "count": 694
+      "count": 703
     },
     {
       "value": 2020,
-      "count": 871
+      "count": 880
     },
     {
       "value": 2021,
-      "count": 837
+      "count": 847
     },
     {
       "value": 2022,
-      "count": 671
+      "count": 692
     },
     {
       "value": 2023,
-      "count": 699
+      "count": 721
     },
     {
       "value": 2024,
-      "count": 685
+      "count": 715
     },
     {
       "value": 2025,
-      "count": 266
+      "count": 306
     },
     {
       "value": 2026,
-      "count": 53
+      "count": 58
     }
   ],
   "pricingByYear": [
     {
       "year": 2006,
-      "titles": 41,
-      "freeShare": 0.024,
+      "titles": 35,
+      "freeShare": 0.029,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 7.86
+      "meanPriceUsd": 6.79
     },
     {
       "year": 2007,
-      "titles": 78,
-      "freeShare": 0.179,
-      "medianPriceUsd": 3.37,
+      "titles": 74,
+      "freeShare": 0.189,
+      "medianPriceUsd": 2.99,
       "meanPriceUsd": 5.36
     },
     {
       "year": 2008,
-      "titles": 92,
-      "freeShare": 0.185,
+      "titles": 89,
+      "freeShare": 0.191,
       "medianPriceUsd": 3.99,
-      "meanPriceUsd": 6.94
+      "meanPriceUsd": 7.06
     },
     {
       "year": 2009,
-      "titles": 159,
-      "freeShare": 0.132,
+      "titles": 153,
+      "freeShare": 0.137,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 7.1
+      "meanPriceUsd": 7.13
     },
     {
       "year": 2010,
-      "titles": 128,
-      "freeShare": 0.109,
+      "titles": 113,
+      "freeShare": 0.124,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 7.58
+      "meanPriceUsd": 6.94
     },
     {
       "year": 2011,
-      "titles": 164,
-      "freeShare": 0.14,
+      "titles": 158,
+      "freeShare": 0.152,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 7.91
+      "meanPriceUsd": 7.35
     },
     {
       "year": 2012,
-      "titles": 239,
-      "freeShare": 0.163,
+      "titles": 228,
+      "freeShare": 0.167,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 6.99
+      "meanPriceUsd": 6.88
     },
     {
       "year": 2013,
-      "titles": 327,
-      "freeShare": 0.119,
-      "medianPriceUsd": 4.99,
-      "meanPriceUsd": 8.71
+      "titles": 313,
+      "freeShare": 0.125,
+      "medianPriceUsd": 5.12,
+      "meanPriceUsd": 8.72
     },
     {
       "year": 2014,
-      "titles": 655,
-      "freeShare": 0.163,
+      "titles": 624,
+      "freeShare": 0.17,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 8.11
+      "meanPriceUsd": 7.96
     },
     {
       "year": 2015,
-      "titles": 768,
-      "freeShare": 0.254,
+      "titles": 749,
+      "freeShare": 0.251,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 7.86
+      "meanPriceUsd": 7.94
     },
     {
       "year": 2016,
-      "titles": 942,
-      "freeShare": 0.224,
-      "medianPriceUsd": 3.99,
-      "meanPriceUsd": 7.51
+      "titles": 924,
+      "freeShare": 0.226,
+      "medianPriceUsd": 3.74,
+      "meanPriceUsd": 7.46
     },
     {
       "year": 2017,
-      "titles": 829,
-      "freeShare": 0.279,
+      "titles": 815,
+      "freeShare": 0.275,
       "medianPriceUsd": 4.99,
-      "meanPriceUsd": 9.61
+      "meanPriceUsd": 9.71
     },
     {
       "year": 2018,
-      "titles": 727,
-      "freeShare": 0.304,
-      "medianPriceUsd": 7.99,
-      "meanPriceUsd": 11.8
+      "titles": 731,
+      "freeShare": 0.302,
+      "medianPriceUsd": 8.99,
+      "meanPriceUsd": 12.14
     },
     {
       "year": 2019,
-      "titles": 694,
-      "freeShare": 0.317,
-      "medianPriceUsd": 8.99,
-      "meanPriceUsd": 12.45
+      "titles": 703,
+      "freeShare": 0.312,
+      "medianPriceUsd": 9.59,
+      "meanPriceUsd": 12.79
     },
     {
       "year": 2020,
-      "titles": 871,
-      "freeShare": 0.317,
+      "titles": 880,
+      "freeShare": 0.31,
       "medianPriceUsd": 7.49,
-      "meanPriceUsd": 12.43
+      "meanPriceUsd": 12.55
     },
     {
       "year": 2021,
-      "titles": 837,
-      "freeShare": 0.204,
+      "titles": 847,
+      "freeShare": 0.201,
       "medianPriceUsd": 6.99,
-      "meanPriceUsd": 10.69
+      "meanPriceUsd": 10.85
     },
     {
       "year": 2022,
-      "titles": 671,
-      "freeShare": 0.124,
+      "titles": 692,
+      "freeShare": 0.121,
       "medianPriceUsd": 8.99,
-      "meanPriceUsd": 13.46
+      "meanPriceUsd": 13.49
     },
     {
       "year": 2023,
-      "titles": 699,
-      "freeShare": 0.099,
+      "titles": 721,
+      "freeShare": 0.096,
       "medianPriceUsd": 8.99,
-      "meanPriceUsd": 13.32
+      "meanPriceUsd": 13.3
     },
     {
       "year": 2024,
-      "titles": 685,
-      "freeShare": 0.077,
+      "titles": 715,
+      "freeShare": 0.07,
       "medianPriceUsd": 9.99,
-      "meanPriceUsd": 14.82
+      "meanPriceUsd": 14.51
     },
     {
       "year": 2025,
-      "titles": 266,
-      "freeShare": 0.038,
-      "medianPriceUsd": 13.87,
-      "meanPriceUsd": 17.13
+      "titles": 306,
+      "freeShare": 0.033,
+      "medianPriceUsd": 13.26,
+      "meanPriceUsd": 16.69
     },
     {
       "year": 2026,
-      "titles": 53,
-      "freeShare": 0.075,
+      "titles": 58,
+      "freeShare": 0.069,
       "medianPriceUsd": 17.99,
-      "meanPriceUsd": 18.55
+      "meanPriceUsd": 18.2
     }
   ],
   "platformByYear": [
     {
       "year": 2006,
-      "linuxShare": 0.268,
-      "macShare": 0.366
+      "linuxShare": 0.314,
+      "macShare": 0.371
     },
     {
       "year": 2007,
-      "linuxShare": 0.038,
-      "macShare": 0.09
+      "linuxShare": 0.041,
+      "macShare": 0.068
     },
     {
       "year": 2008,
-      "linuxShare": 0.065,
-      "macShare": 0.076
+      "linuxShare": 0.067,
+      "macShare": 0.067
     },
     {
       "year": 2009,
-      "linuxShare": 0.138,
-      "macShare": 0.258
-    },
-    {
-      "year": 2010,
-      "linuxShare": 0.18,
-      "macShare": 0.281
-    },
-    {
-      "year": 2011,
-      "linuxShare": 0.183,
+      "linuxShare": 0.144,
       "macShare": 0.268
     },
     {
+      "year": 2010,
+      "linuxShare": 0.195,
+      "macShare": 0.292
+    },
+    {
+      "year": 2011,
+      "linuxShare": 0.184,
+      "macShare": 0.272
+    },
+    {
       "year": 2012,
-      "linuxShare": 0.297,
-      "macShare": 0.423
+      "linuxShare": 0.285,
+      "macShare": 0.421
     },
     {
       "year": 2013,
-      "linuxShare": 0.44,
-      "macShare": 0.514
+      "linuxShare": 0.441,
+      "macShare": 0.518
     },
     {
       "year": 2014,
-      "linuxShare": 0.331,
-      "macShare": 0.432
+      "linuxShare": 0.329,
+      "macShare": 0.428
     },
     {
       "year": 2015,
-      "linuxShare": 0.359,
-      "macShare": 0.47
+      "linuxShare": 0.358,
+      "macShare": 0.463
     },
     {
       "year": 2016,
-      "linuxShare": 0.308,
-      "macShare": 0.419
+      "linuxShare": 0.313,
+      "macShare": 0.427
     },
     {
       "year": 2017,
-      "linuxShare": 0.267,
-      "macShare": 0.378
+      "linuxShare": 0.269,
+      "macShare": 0.377
     },
     {
       "year": 2018,
-      "linuxShare": 0.209,
-      "macShare": 0.355
+      "linuxShare": 0.208,
+      "macShare": 0.356
     },
     {
       "year": 2019,
-      "linuxShare": 0.161,
-      "macShare": 0.303
+      "linuxShare": 0.165,
+      "macShare": 0.302
     },
     {
       "year": 2020,
-      "linuxShare": 0.146,
-      "macShare": 0.276
+      "linuxShare": 0.141,
+      "macShare": 0.265
     },
     {
       "year": 2021,
-      "linuxShare": 0.152,
-      "macShare": 0.257
+      "linuxShare": 0.155,
+      "macShare": 0.263
     },
     {
       "year": 2022,
-      "linuxShare": 0.119,
-      "macShare": 0.192
+      "linuxShare": 0.113,
+      "macShare": 0.182
     },
     {
       "year": 2023,
-      "linuxShare": 0.102,
-      "macShare": 0.187
+      "linuxShare": 0.1,
+      "macShare": 0.184
     },
     {
       "year": 2024,
-      "linuxShare": 0.107,
-      "macShare": 0.199
+      "linuxShare": 0.103,
+      "macShare": 0.197
     },
     {
       "year": 2025,
-      "linuxShare": 0.102,
-      "macShare": 0.192
+      "linuxShare": 0.095,
+      "macShare": 0.193
     },
     {
       "year": 2026,
-      "linuxShare": 0.151,
-      "macShare": 0.226
+      "linuxShare": 0.138,
+      "macShare": 0.207
     }
   ],
   "reviewByGenre": [
     {
       "genre": "Indie",
-      "titles": 5912,
+      "titles": 5940,
       "medianReviewScore": 1,
-      "freeShare": 0.187
+      "freeShare": 0.183
     },
     {
       "genre": "Action",
-      "titles": 4825,
-      "medianReviewScore": 0.817,
-      "freeShare": 0.197
+      "titles": 4797,
+      "medianReviewScore": 0.818,
+      "freeShare": 0.196
     },
     {
       "genre": "Adventure",
-      "titles": 4088,
-      "medianReviewScore": 1,
-      "freeShare": 0.158
-    },
-    {
-      "genre": "RPG",
-      "titles": 2520,
-      "medianReviewScore": 1,
-      "freeShare": 0.19
+      "titles": 4091,
+      "medianReviewScore": 0.84,
+      "freeShare": 0.156
     },
     {
       "genre": "Casual",
-      "titles": 2506,
+      "titles": 2534,
       "medianReviewScore": 1,
-      "freeShare": 0.237
+      "freeShare": 0.23
+    },
+    {
+      "genre": "RPG",
+      "titles": 2523,
+      "medianReviewScore": 0.816,
+      "freeShare": 0.189
     },
     {
       "genre": "Strategy",
-      "titles": 2498,
+      "titles": 2502,
       "medianReviewScore": 1,
       "freeShare": 0.199
     },
     {
       "genre": "Simulation",
-      "titles": 2258,
+      "titles": 2320,
       "medianReviewScore": 1,
-      "freeShare": 0.18
+      "freeShare": 0.175
     },
     {
       "genre": "Free To Play",
-      "titles": 1325,
-      "medianReviewScore": 0.771,
-      "freeShare": 0.983
+      "titles": 1307,
+      "medianReviewScore": 0.77,
+      "freeShare": 0.984
     },
     {
       "genre": "Massively Multiplayer",
-      "titles": 576,
+      "titles": 574,
       "medianReviewScore": 1,
-      "freeShare": 0.727
+      "freeShare": 0.728
     },
     {
       "genre": "Early Access",
-      "titles": 568,
+      "titles": 570,
       "medianReviewScore": 1,
-      "freeShare": 0.29
+      "freeShare": 0.288
     },
     {
       "genre": "Sports",
-      "titles": 428,
+      "titles": 422,
       "medianReviewScore": 1,
-      "freeShare": 0.371
+      "freeShare": 0.372
     },
     {
       "genre": "Racing",
-      "titles": 372,
-      "medianReviewScore": 1,
-      "freeShare": 0.263
+      "titles": 371,
+      "medianReviewScore": 0.814,
+      "freeShare": 0.253
     },
     {
       "genre": "Utilities",
-      "titles": 87,
-      "medianReviewScore": 0.801,
-      "freeShare": 0.471
+      "titles": 84,
+      "medianReviewScore": 1,
+      "freeShare": 0.488
     },
     {
       "genre": "Design & Illustration",
@@ -710,15 +710,15 @@
     },
     {
       "genre": "Animation & Modeling",
-      "titles": 40,
-      "medianReviewScore": 1,
-      "freeShare": 0.6
+      "titles": 39,
+      "medianReviewScore": 0.791,
+      "freeShare": 0.615
     },
     {
       "genre": "Video Production",
-      "titles": 31,
-      "medianReviewScore": 0.781,
-      "freeShare": 0.581
+      "titles": 30,
+      "medianReviewScore": 1,
+      "freeShare": 0.6
     },
     {
       "genre": "Game Development",
@@ -740,12 +740,12 @@
     }
   ],
   "ownershipConcentration": {
-    "totalEstimatedOwners": 9224025000,
-    "top1pctShare": 0.329,
-    "top5pctShare": 0.5363,
-    "top10pctShare": 0.6506,
-    "top25pctShare": 0.8073
+    "totalEstimatedOwners": 8884350000,
+    "top1pctShare": 0.3275,
+    "top5pctShare": 0.5355,
+    "top10pctShare": 0.6461,
+    "top25pctShare": 0.805
   },
   "pulledRecords": 10000,
-  "reportedTotal": 10908
+  "reportedTotal": 304450
 }

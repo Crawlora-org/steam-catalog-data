@@ -58,7 +58,14 @@ volume-gated bands), `average_forever_min`/`median_forever_min` (playtime), `gen
 - **`review_tier`** follows Steam's own volume-gated algorithm ("Very Positive" needs 50+ reviews,
   "Overwhelmingly" 500+), so it matches the store label rather than raw ratio.
 - Recent release years (2025–2026) have small samples; the robust price/platform trends run 2012→2024.
-- Snapshot date: 2026-07-11.
+- Snapshot date: **2026-09-07** (version 2). Version 1 was the 2026-07-11 pull the *State of Steam 2026* article cites.
+
+## Versions
+
+| Version | Snapshot | Notes |
+|---|---|---|
+| 2 | 2026-09-07 | Aggregates re-pulled from the same top-10,000-by-owners universe (304,450 live records). Top 1% hold 32.8% of 8.88B estimated owner-copies (v1: 32.9% of 9.22B); free-to-play 2,023 of 10,000; 2024 median new-game price still $9.99. `data/sample.jsonl` is unchanged from v1. |
+| 1 | 2026-07-11 | The aggregate the [State of Steam 2026](https://crawlora.net/blog/state-of-steam-2026) article is written against. |
 
 ## License
 
